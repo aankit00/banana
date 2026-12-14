@@ -2,9 +2,9 @@
   "name": "Banana",
   "type": "module",
   "scripts": {
-    "dev": "tsx watch src/index.ts",
+    "dev": "tsx watch src/local.ts",
     "build": "tsc",
-    "start": "node dist/index.js"
+    "start": "node dist/local.js"
   },
   "dependencies": {
     "@hono/node-server": "^2.1.4",
