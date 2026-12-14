@@ -8,11 +8,11 @@
   },
   "dependencies": {
     "@hono/node-server": "^2.1.4",
+    "@types/node": "^26.6.12",
     "hono": "^5.0.0"
   },
   "devDependencies": {
     "@hono/cli": "^1.0.0",
-    "@types/node": "^26.1.1",
     "tsx": "^4.23.0",
     "typescript": "^7.0.2"
   }
